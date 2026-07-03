@@ -3,8 +3,8 @@ import circuit.Wire;
 import core.AbstractGate;
 
 public class ANDGate extends AbstractGate {
-    protected ANDGate(String name, Wire inputA, Wire inputB, Wire output) {
-        super(name, inputA, inputB, output);
+    protected ANDGate( Wire inputA, Wire inputB, Wire output) {
+        super("AND", inputA, inputB, output);
     }
 
     @Override
