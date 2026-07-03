@@ -1,27 +1,28 @@
 package circuit;
 
-public class Wire {
-    private String name;
+public final class Wire {
+    private final String name;
     private boolean signal;
-
     public Wire(String name) {
+        if (name == null || name.isBlank()) {
+            IO.println("Wire name must not be blank.");
+            this.name = "DEFAULT";
+            return;
+        }
         this.name = name;
         this.signal = false;
     }
-    public Wire(String name, boolean signal) {
-        this.name = name;
-        this.signal = signal;
-    }
     public boolean read() {
-        return this.signal;
-    }
-    public String getName() {
-        return this.name;
+        return signal;
     }
     public void drive(boolean signal) {
         this.signal = signal;
     }
+    public String getName() {
+        return name;
+    }
+    @Override
     public String toString() {
-        return "Wire name = " + name + " signal = " + signal;
+        return name + "=" + (signal ? "1" : "0");
     }
 }
