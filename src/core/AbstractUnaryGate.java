@@ -19,7 +19,7 @@ public abstract class AbstractUnaryGate implements Driveable {
         boolean a = input.read();
         boolean result = computeOutput(a);
         output.drive(result);
-        System.out.printf("  %-18s  %-9s         ->  %s%n",
+        System.out.printf("  %-18s  %-9s ->  %s%n",
                 name,
                 input,
                 output);
