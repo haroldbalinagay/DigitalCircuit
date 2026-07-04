@@ -3,7 +3,7 @@ import circuit.Wire;
 import core.AbstractUnaryGate;
 
 public final class NOTGate extends AbstractUnaryGate {
-    public NOTGate(String name, Wire input, Wire output) {
+    public NOTGate(Wire input, Wire output) {
         super("NOT", input, output);
     }
 
